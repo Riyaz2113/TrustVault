@@ -1,0 +1,23 @@
+{
+  "name": "trustvault-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env scripts/server.mjs",
+    "start:production": "node --env-file-if-exists=.env scripts/server.mjs --production",
+    "db:migrate": "node --env-file-if-exists=.env scripts/database.mjs",
+    "test": "node --env-file-if-exists=.env --test tests/gates.test.mjs",
+    "test:browser": "node --env-file-if-exists=.env tests/browser.mjs"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^5.6.205",
+    "pg": "8.16.3"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.58.2"
+  }
+}
