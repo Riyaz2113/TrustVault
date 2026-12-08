@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><meta name="referrer" content="no-referrer"><title>TrustVault · Document workspace</title>
+<link rel="stylesheet" href="/css/style.css"><script type="module" src="/js/workspace.js"></script></head>
+<body><header><a class="brand" href="/"><span class="mark" aria-hidden="true">▦</span> TrustVault</a><div id="identity" hidden><span id="actor"></span> <button id="logout" class="quiet">Sign out</button></div></header>
+<main><section id="access" class="entry" hidden>
+<div class="intro"><div class="rule"></div><h1>A private place<br>for your documents.</h1><p>Share a document with a colleague, choose what they can do, and see who opened it.</p></div>
+<form id="auth" class="card"><h2 id="authTitle">Sign in</h2><label>Username<input id="username" autocomplete="username" required maxlength="40" autocapitalize="none" spellcheck="false"></label>
+<label>Password<input id="password" autocomplete="current-password" type="password" required maxlength="128"></label><p id="hint" hidden>Use 12–128 characters. Share your username with colleagues who need to grant you access.</p>
+<button class="primary" id="authSubmit">Sign in</button><button type="button" class="quiet" id="mode">Create an account</button></form></section>
+<section id="desk" hidden><div class="heading"><div><p class="eyebrow">DOCUMENT WORKSPACE</p><h1>My documents</h1></div><button id="upload" class="primary">↑ &nbsp; Upload document</button></div>
+<input type="file" id="file" accept=".pdf,.txt,.png,.jpg,.jpeg" hidden>
+<nav id="tabs" aria-label="Document lists"><button data-tab="owned" aria-pressed="true">Owned by me</button><button data-tab="shared" aria-pressed="false">Shared with me</button><button data-tab="removed" aria-pressed="false">Deleted</button></nav>
+<div id="collection" class="collection"></div></section>
+<p id="notice" role="status" aria-live="polite"></p></main>
+<dialog id="dialog"><div class="dialoghead"><h2 id="dialogTitle"></h2><button id="close" aria-label="Close dialog" class="quiet">Close</button></div><div id="panel"></div><p id="dialogNote" role="status"></p></dialog>
+</body></html>
